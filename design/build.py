@@ -825,7 +825,7 @@ PAGES = [
      'No posted roles. We hire people we cannot not hire. What the work is like, and a '
      'form that goes straight to a founder.'),
     ('pricing', 'Pricing — unlimited users and AI, plans by new transactions | OHM',
-     'Unlimited users and AI. Intern free for 20 new transactions a month; Executive ₹2,999 (was ₹4,999) for 1,000; Manager ₹4,999 (was ₹9,999) for 3,000. Plus GST.'),
+     'Unlimited users and AI. Intern free for 20 new transactions a month; Executive ₹2,999 (was ₹4,999) for 1,000; Manager ₹4,999 (was ₹9,999) for 2,000. Plus GST.'),
     ('terms', 'Terms | OHM',
      'The terms of using OHM, in plain words: your account, what OHM does, paying, your data, and what happens if '
      'either of us stops.'),
