@@ -328,6 +328,8 @@ body = body.replace(_last_nav_link, _last_nav_link
     # Pricing, after the page's own sections (owner, 2026-10-04: "add pricing to menu"). An absolute path, so it is the same link
     # on the home page, the content pages and the French site (which has no pricing page of its own yet).
     + '<a data-nav-pricing="1" href="/pricing" style="white-space: nowrap;">Pricing</a>'
+    # Get the app (owner, 2026-12-25: "there the link should be put to download the app"): OHM's own page for Android, iPhone and a computer.
+    + '<a data-nav-app="1" href="https://workspace.yantrailabs.com/app" style="white-space: nowrap;">Get the app</a>'
     + '<a data-nav-login-m="1" href="#login" style="white-space: nowrap;">Log in</a>', 1)
 
 # `content-visibility: auto` on the two scroll-pinned sections makes Chrome

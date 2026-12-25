@@ -9,7 +9,7 @@
      Formspree / Basin / Getform, or your own API with CORS enabled.
      Until it is set, the form refuses to submit and tells the visitor to email
      instead, rather than silently swallowing a lead. */
-  var FORM_ENDPOINT = '/api/savings-check';
+  var FORM_ENDPOINT = 'C:/Program Files/Git/api/savings-check';
   var CAREER_ENDPOINT = '/api/careers';
   var FORM_FALLBACK_EMAIL = 'rohit@yantrailabs.com';
   var MAX_CV_BYTES = 10 * 1024 * 1024;
